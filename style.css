@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(243, 97, 44);
+}
+
+.l99{
+    text-align: center;
+    border-bottom: 2px solid cyan;
+    width: 480px;
+    color: cyan;
+    display: flex;
+    gap: 120px;
+    margin-left: 200px;
+}
+
+.y6{
+    width: 80px;
+    height: 50px;
+    margin-left: 200px;
+}
+
+.j7{
+    margin-left: 6px;
+    font-size: 10px;
+}
+
+.G4{
+    gap: 40PX;
+}
